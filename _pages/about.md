@@ -38,9 +38,14 @@ PhD supervisor: Professor Junxian He, HKUST NLP Group; Professor Junxian He prev
 ## Publications
 
 {% assign publications = site.publications | sort: "year" | reverse %}
+<ul>
 {% for publication in publications %}
-- **[{{ publication.title }}]({{ publication.url | relative_url }})** — {{ publication.venue }}, {{ publication.year }} — {{ publication.role }}
+  <li>
+    <strong><a href="{{ publication.url | relative_url }}">{{ publication.title }}</a></strong> — {{ publication.venue }}, {{ publication.year }} — {{ publication.role }}<br>
+    <small>{{ publication.citation }}</small>
+  </li>
 {% endfor %}
+</ul>
 
 ## Contact
 
