@@ -1,0 +1,4 @@
+author:
+  name: "Junteng Liu"
+  bio: "First-year PhD candidate at HKUST NLP Group. Research focuses on natural language processing and machine learning."
+  email: "jliugi@connect.ust.hk"
